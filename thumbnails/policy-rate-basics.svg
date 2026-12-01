@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">政策金利とは？日銀の金融政策と預金・債券・株価・為替への影響</title>
+<desc id="desc">日本銀行が短期市場金利に働きかけ、預金・貸出、債券、株式、為替へ影響が広がる仕組み。</desc>
+<rect width="1200" height="675" fill="#668f78"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="270" letter-spacing="-8" fill="#f5f2e8" opacity=".09"><text x="18" y="400">Invest</text><text x="1180" y="605" text-anchor="end">Atlas</text></g>
+<rect x="24" y="22" width="1152" height="150" rx="22" fill="#fff" stroke="#416b55" stroke-width="2"/>
+<text x="600" y="57" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#416b55">MONETARY POLICY</text>
+<text x="600" y="116" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="800" fill="#17354a">政策金利とは？</text>
+<text x="600" y="157" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="650" fill="#405565">日銀の金融政策と預金・債券・株価・為替への影響</text>
+<g font-family="sans-serif" font-weight="800" text-anchor="middle">
+<rect x="85" y="260" width="270" height="110" rx="20" fill="#fff" stroke="#416b55" stroke-width="4"/>
+<text x="220" y="326" font-size="36" fill="#285b43">日本銀行</text>
+<rect x="465" y="260" width="270" height="110" rx="20" fill="#e7edf4" stroke="#6685a3" stroke-width="4"/>
+<text x="600" y="326" font-size="36" fill="#365b7d">短期市場金利</text>
+<rect x="845" y="260" width="270" height="110" rx="20" fill="#f6eadb" stroke="#b78345" stroke-width="4"/>
+<text x="980" y="326" font-size="36" fill="#86571e">金融市場・経済</text>
+</g>
+<g fill="none" stroke="#f7f4e9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M365 315 H445 M428 298 L447 315 L428 332 M745 315 H825 M808 298 L827 315 L808 332"/></g>
+<g font-family="sans-serif" font-weight="800" text-anchor="middle">
+<rect x="100" y="435" width="220" height="75" rx="16" fill="#e5f0e9"/><text x="210" y="484" font-size="31" fill="#285b43">預金・融資</text>
+<rect x="355" y="435" width="220" height="75" rx="16" fill="#e7edf4"/><text x="465" y="484" font-size="31" fill="#365b7d">債券</text>
+<rect x="610" y="435" width="220" height="75" rx="16" fill="#f6eadb"/><text x="720" y="484" font-size="31" fill="#86571e">株式</text>
+<rect x="865" y="435" width="220" height="75" rx="16" fill="#eee8f3"/><text x="975" y="484" font-size="31" fill="#654c7e">為替</text>
+</g>
+<text x="600" y="585" text-anchor="middle" font-family="sans-serif" font-size="35" font-weight="800" fill="#fff">金利の変化は複数の経路で波及</text>
+</svg>

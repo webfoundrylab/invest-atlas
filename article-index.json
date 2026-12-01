@@ -932,7 +932,8 @@
         "investment-trust-vs-etf.html",
         "diversification-basics.html",
         "simple-investing-guide.html",
-        "asset-allocation-guide.html"
+        "asset-allocation-guide.html",
+        "policy-rate-basics.html"
       ],
       "publishedAt": "2026-10-30",
       "updatedAt": "2026-10-30",
@@ -1629,7 +1630,8 @@
         "global-vs-sp500.html",
         "global-equity-indexes.html",
         "orbukan-guide.html",
-        "risk-return-basics.html"
+        "risk-return-basics.html",
+        "policy-rate-basics.html"
       ],
       "thumbnail": "thumbnails/currency-risk.svg",
       "publishedAt": "2026-11-18",
@@ -1806,6 +1808,37 @@
       "publishedAt": "2026-11-27",
       "updatedAt": "2026-11-27",
       "publishOrder": 50
+    },
+    {
+      "slug": "policy-rate-basics.html",
+      "title": "政策金利とは？日銀の金融政策と預金・債券・株価・為替への影響",
+      "mainTitle": "政策金利とは？",
+      "subtitle": "日銀の金融政策と預金・債券・株価・為替への影響",
+      "summary": "政策金利の意味と日本銀行の金融政策の仕組みを解説。2026年11月23日時点の政策金利、預金・住宅ローン・債券・株価・為替への波及経路、利上げ・利下げが市場に織り込まれる仕組みを具体例で整理します。",
+      "category": "markets",
+      "subcategory": "economic-indicators",
+      "tags": [
+        "政策金利",
+        "日本銀行",
+        "金融政策",
+        "無担保コールレート",
+        "利上げ",
+        "利下げ",
+        "預金金利",
+        "住宅ローン",
+        "債券",
+        "株価",
+        "為替"
+      ],
+      "status": "published",
+      "related": [
+        "bonds-basics.html",
+        "currency-risk.html"
+      ],
+      "thumbnail": "thumbnails/policy-rate-basics.svg",
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "publishOrder": 51
     }
   ],
   "pages": [

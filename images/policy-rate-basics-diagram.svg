@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">政策金利が経済・金融市場へ波及する経路</title>
+<desc id="d">日本銀行が短期市場金利を誘導し、預金・貸出金利、債券、株式、為替を通じて家計・企業・物価へ影響が広がる。</desc>
+<rect width="1200" height="760" rx="24" fill="#f4f7f8"/>
+<text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="800" fill="#17354a">政策金利から経済・市場へ</text>
+<rect x="390" y="95" width="420" height="100" rx="20" fill="#477da4"/>
+<text x="600" y="137" text-anchor="middle" font-family="sans-serif" font-size="29" font-weight="800" fill="#fff">日本銀行</text>
+<text x="600" y="173" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#fff">金融政策決定会合・金融調節</text>
+<path d="M600 195 V238" stroke="#526f82" stroke-width="6" fill="none"/><path d="M588 225 L600 241 L612 225" stroke="#526f82" stroke-width="6" fill="none"/>
+<rect x="390" y="245" width="420" height="90" rx="18" fill="#dceaf2" stroke="#477da4" stroke-width="3"/>
+<text x="600" y="282" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="800" fill="#17354a">短期市場金利</text>
+<text x="600" y="316" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#405565">無担保コールレートなど</text>
+<path d="M600 335 V375 M150 375 H1050 M150 375 V408 M450 375 V408 M750 375 V408 M1050 375 V408" stroke="#526f82" stroke-width="5" fill="none"/>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="35" y="410" width="230" height="120" rx="18" fill="#e5f0e9" stroke="#65927b" stroke-width="3"/>
+<text x="150" y="455" font-size="28" font-weight="800" fill="#285b43">預金・貸出</text><text x="150" y="495" font-size="22" fill="#405565">家計・企業の金利負担</text>
+<rect x="335" y="410" width="230" height="120" rx="18" fill="#e7edf4" stroke="#6685a3" stroke-width="3"/>
+<text x="450" y="455" font-size="28" font-weight="800" fill="#365b7d">債券</text><text x="450" y="495" font-size="22" fill="#405565">利回り・価格・期間</text>
+<rect x="635" y="410" width="230" height="120" rx="18" fill="#f6eadb" stroke="#b78345" stroke-width="3"/>
+<text x="750" y="455" font-size="28" font-weight="800" fill="#86571e">株式</text><text x="750" y="495" font-size="22" fill="#405565">利益・割引率・評価</text>
+<rect x="935" y="410" width="230" height="120" rx="18" fill="#eee8f3" stroke="#8a72a2" stroke-width="3"/>
+<text x="1050" y="455" font-size="28" font-weight="800" fill="#654c7e">為替</text><text x="1050" y="495" font-size="22" fill="#405565">内外金利差・予想</text>
+</g>
+<path d="M150 530 V580 M450 530 V580 M750 530 V580 M1050 530 V580 M150 580 H1050" stroke="#7b8e99" stroke-width="4" fill="none"/>
+<path d="M600 580 V615" stroke="#526f82" stroke-width="6"/><path d="M588 603 L600 620 L612 603" stroke="#526f82" stroke-width="6" fill="none"/>
+<rect x="250" y="625" width="700" height="90" rx="18" fill="#17354a"/>
+<text x="600" y="663" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="800" fill="#fff">消費・投資・景気・物価へ</text>
+<text x="600" y="697" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#dceaf2">影響の大きさと現れる時期は経路ごとに異なる</text>
+</svg>
