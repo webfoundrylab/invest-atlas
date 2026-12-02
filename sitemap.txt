@@ -50,6 +50,7 @@ https://webfoundrylab.github.io/invest-atlas/roa-basics.html
 https://webfoundrylab.github.io/invest-atlas/roic-basics.html
 https://webfoundrylab.github.io/invest-atlas/gold-investing.html
 https://webfoundrylab.github.io/invest-atlas/policy-rate-basics.html
+https://webfoundrylab.github.io/invest-atlas/inflation-investing.html
 https://webfoundrylab.github.io/invest-atlas/categories/
 https://webfoundrylab.github.io/invest-atlas/categories/basics/
 https://webfoundrylab.github.io/invest-atlas/categories/basics/getting-started/

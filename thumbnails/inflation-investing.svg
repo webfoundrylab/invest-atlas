@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#b77a45"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="270" letter-spacing="-8" fill="#f2d1ae" opacity=".06"><text x="18" y="400">Invest</text><text x="1180" y="605" text-anchor="end">Atlas</text></g>
+<rect x="24" y="22" width="1152" height="150" rx="22" fill="#fff" stroke="#bd7b42" stroke-width="2"/>
+<text x="600" y="57" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#bd7b42">INFLATION</text>
+<text x="600" y="116" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="800" fill="#17354a">インフレとは？</text>
+<text x="600" y="157" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="650" fill="#405565">物価上昇が現金・投資に与える影響</text>
+<text x="600" y="250" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="800" fill="#294d50">年2%の物価上昇が20年続くと</text>
+<g>
+<rect x="105" y="290" width="385" height="250" rx="24" fill="#fff" stroke="#287e74" stroke-width="6"/>
+<rect x="710" y="290" width="385" height="250" rx="24" fill="#fff" stroke="#d78652" stroke-width="6"/>
+<g font-family="sans-serif" font-size="38" font-weight="800" text-anchor="middle" fill="#294d50"><text x="297" y="350">現在</text><text x="902" y="350">20年後</text><text x="297" y="410">100万円</text><text x="902" y="410">100万円</text></g>
+<g fill="#287e74" stroke="#287e74" stroke-width="7" stroke-linejoin="round">
+<path d="M183 438 H237 L231 498 H189 Z" /><path d="M195 438 Q210 408 225 438" fill="none" stroke-linecap="round"/>
+<path d="M258 438 H312 L306 498 H264 Z"/><path d="M270 438 Q285 408 300 438" fill="none" stroke-linecap="round"/>
+<path d="M333 438 H387 L381 498 H339 Z"/><path d="M345 438 Q360 408 375 438" fill="none" stroke-linecap="round"/>
+</g>
+<g fill="#d78652" stroke="#d78652" stroke-width="7" stroke-linejoin="round">
+<path d="M814 438 H868 L862 498 H820 Z"/><path d="M826 438 Q841 408 856 438" fill="none" stroke-linecap="round"/>
+<path d="M889 438 H943 L937 498 H895 Z"/><path d="M901 438 Q916 408 931 438" fill="none" stroke-linecap="round"/>
+</g>
+<path d="M525 405 H675" stroke="#536879" stroke-width="12" stroke-linecap="round"/><path d="M640 365 L685 405 L640 445" fill="none" stroke="#536879" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="600" y="620" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="800" fill="#fff">20年後の100万円の購買力 ＝ 現在の約67.3万円相当</text>
+</svg>

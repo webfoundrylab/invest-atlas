@@ -649,7 +649,8 @@
         "investment-trust-fees.html",
         "nisa-basics.html",
         "before-you-invest.html",
-        "risk-return-basics.html"
+        "risk-return-basics.html",
+        "inflation-investing.html"
       ],
       "publishedAt": "2026-10-26",
       "updatedAt": "2026-10-26",
@@ -752,7 +753,8 @@
         "compound-growth.html",
         "diversification-basics.html",
         "orbukan-guide.html",
-        "bonds-basics.html"
+        "bonds-basics.html",
+        "inflation-investing.html"
       ],
       "publishedAt": "2026-10-28",
       "updatedAt": "2026-10-28",
@@ -933,7 +935,8 @@
         "diversification-basics.html",
         "simple-investing-guide.html",
         "asset-allocation-guide.html",
-        "policy-rate-basics.html"
+        "policy-rate-basics.html",
+        "inflation-investing.html"
       ],
       "publishedAt": "2026-10-30",
       "updatedAt": "2026-10-30",
@@ -1839,6 +1842,32 @@
       "publishedAt": "2026-12-01",
       "updatedAt": "2026-12-01",
       "publishOrder": 51
+    },
+    {
+      "slug": "inflation-investing.html",
+      "title": "インフレとは？物価上昇が現金・投資に与える影響",
+      "mainTitle": "インフレとは？",
+      "subtitle": "物価上昇が現金・投資に与える影響",
+      "summary": "インフレの意味とCPIの見方を、最新の日本の物価統計と具体例で解説。物価上昇による購買力の変化、名目金利と実質金利、預金・債券・株式・実物資産への影響を整理します。",
+      "category": "markets",
+      "subcategory": "fx-rates-inflation",
+      "tags": [
+        "インフレ",
+        "物価",
+        "実質価値",
+        "金利",
+        "資産形成"
+      ],
+      "status": "published",
+      "related": [
+        "bonds-basics.html",
+        "risk-return-basics.html",
+        "compound-growth.html"
+      ],
+      "thumbnail": "thumbnails/inflation-investing.svg",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "publishOrder": 52
     }
   ],
   "pages": [
