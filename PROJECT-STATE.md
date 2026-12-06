@@ -3,7 +3,7 @@
 - 「ETFとは？仕組み・価格・売買方法と注意点」を公開。公開URL：`https://webfoundrylab.github.io/invest-atlas/etf-basics.html`。公開日2026-12-06、公開順53。
 - Private stockのmanifestで `registry_entry.status=draft` のまま `queue.json` が `scheduled` となっていた不整合を修正。公開スクリプトの必須条件に合わせmanifestを更新。
 - あわせて、公開ワークフローを整理。通常のpushは構文・キュー確認のみとし、毎日05:00 JSTのscheduleで先頭のscheduled記事を最大1本公開する設計を維持。即時公開はworkflow_dispatchのpublish、または明示的な `[publish-now]` を含むコミットに限定し、通常の原稿更新で予定記事が意図せず公開されないようにした。dry-run完了メッセージもworkflow_dispatchのdry-run時だけ表示するよう修正。
-- 修正後のGitHub Actions run `47595580623` は成功。公開側への反映、サイト生成、コンテンツ検証、公開コミット、stockキューのpublished更新を確認。公開コミット `09e4848b5142dddb5b2fc26b68f65c0b287be447`、stock側ワークフロー修正コミット `90cad0366f1605c839801629ce3f4dc964be6f78`。
+- 修正後のGitHub Actions run `47595580623` は成功。公開側への反映、サイト生成、コンテンツ検証、公開コミット、stockキューのpublished更新を確認。公開コミット `09e4848b5142dddb5b2fc26b68f65c0b287be447`、stock側ワークフロー最終修正コミット `50706f6a2becc0b5af9181e771861333dc102ade`。通常pushで公開準備・公開がスキップされることをActions run `47596045675`（success）で確認。
 - 公開URLのブラウザ実表示は未確認。
 
 ## 2026-12-06 「米国市場の休場中もETF価格は動く？」を仕上げ・監査
@@ -12,7 +12,7 @@
 - 情報確認日を2026-12-06へ更新。JPXのiNAV（NAVは前日終値基準、iNAVは取引時間中15秒ごと）、大和AMの海外市場休場中の先物・為替による理論価格形成、CMEのE-mini S&P500先物取引時間、S&P Globalの代理価格・公正価値調整、JPXの設定・交換停止時の乖離リスクを公式資料で再確認。
 - 関連記事4件（為替リスク、株価指数、基準価額、投資信託とETFの違い）への本文リンクをすべて確認し、不足していた株価指数記事へのリンクを追加。リンク先はいずれも公開済み。目次アンカー切れなし、h1=1、stock原稿noindex,nofollow、カテゴリ階層、ファイル参照を確認。
 - サムネイル・本文図解のSVGをXMLパーサーで検証し、1200px基準・日本語フォントで実レンダリング。図解中央の説明文が枠からはみ出す問題を検出し、2行に再構成して枠内への収まりを確認。manifestの `visuals_complete` と `thumbnail_svg` はtrueへ更新。
-- stock更新コミット：manifest `1649598b`、本文 `9fabf746`・内部リンク追加 `33ec113f`、サムネイル `7b64cbd6`、図解 `e7e91157`、監査記録 `cb7318d7`、最終チェック `5944bc98`。
+- stock更新コミット：manifest `1649598b`、本文 `9fabf746`・内部リンク追加 `33ec113f`、サムネイル `7b64cbd6`、図解 `e7e91157`、監査記録 `cb7318d7`、最終チェック・リンク監査追記 `8b00ade0`。
 - 状態：`audit_pending`。公開キュー未登録。ユーザー環境の `preview.bat` による本番同等プレビューとPC/スマートフォン実画面確認は未実施。内容確認後、ユーザーの「プレビューOK」で最終監査・ready化・キュー登録へ進む。
 
 
