@@ -2,7 +2,7 @@
 
 - 「ETFとは？仕組み・価格・売買方法と注意点」を公開。公開URL：`https://webfoundrylab.github.io/invest-atlas/etf-basics.html`。公開日2026-12-06、公開順53。
 - Private stockのmanifestで `registry_entry.status=draft` のまま `queue.json` が `scheduled` となっていた不整合を修正。公開スクリプトの必須条件に合わせmanifestを更新。
-- あわせて、stockリポジトリへのpushイベントではキュー確認のみで公開準備を実行しないワークフロー設計を修正。記事パッケージ・キュー等の関連変更で公開処理を実行するようトリガー条件を変更。
+- あわせて、公開ワークフローを整理。通常のpushは構文・キュー確認のみとし、毎日05:00 JSTのscheduleで先頭のscheduled記事を最大1本公開する設計を維持。即時公開はworkflow_dispatchのpublish、または明示的な `[publish-now]` を含むコミットに限定し、通常の原稿更新で予定記事が意図せず公開されないようにした。dry-run完了メッセージもworkflow_dispatchのdry-run時だけ表示するよう修正。
 - 修正後のGitHub Actions run `47595580623` は成功。公開側への反映、サイト生成、コンテンツ検証、公開コミット、stockキューのpublished更新を確認。公開コミット `09e4848b5142dddb5b2fc26b68f65c0b287be447`、stock側ワークフロー修正コミット `90cad0366f1605c839801629ce3f4dc964be6f78`。
 - 公開URLのブラウザ実表示は未確認。
 
