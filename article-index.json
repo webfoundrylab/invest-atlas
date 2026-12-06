@@ -387,7 +387,8 @@
         "ai-semiconductor-investing.html",
         "investment-trust-investment-targets.html",
         "investment-trust-nav.html",
-        "bonds-basics.html"
+        "bonds-basics.html",
+        "etf-basics.html"
       ],
       "subcategory": "fund-etf-comparison",
       "publishedAt": "2026-10-24",
@@ -417,7 +418,8 @@
         "nisa-basics.html",
         "investment-trust-actual-cost.html",
         "investment-trust-nav.html",
-        "orbukan-guide.html"
+        "orbukan-guide.html",
+        "etf-basics.html"
       ],
       "subcategory": "fund-costs",
       "topic": "expense-types",
@@ -683,7 +685,8 @@
         "investment-trust-vs-etf.html",
         "investment-trust-fees.html",
         "simple-investing-guide.html",
-        "investment-trust-distributions.html"
+        "investment-trust-distributions.html",
+        "etf-basics.html"
       ],
       "publishedAt": "2026-10-27",
       "updatedAt": "2026-10-27",
@@ -1868,6 +1871,37 @@
       "publishedAt": "2026-12-03",
       "updatedAt": "2026-12-03",
       "publishOrder": 52
+    },
+    {
+      "slug": "etf-basics.html",
+      "title": "ETFとは？仕組み・価格・売買方法と注意点",
+      "mainTitle": "ETFとは？",
+      "subtitle": "仕組み・価格・売買方法と注意点",
+      "summary": "ETF（上場投資信託）の仕組みを、設定・交換、市場価格・基準価額・iNAV、注文方法、費用、リスクから解説。価格の乖離を確認する具体例も紹介します。",
+      "category": "funds",
+      "subcategory": "etf-basics",
+      "tags": [
+        "ETF",
+        "上場投資信託",
+        "市場価格",
+        "基準価額",
+        "iNAV",
+        "プレミアム",
+        "ディスカウント",
+        "売買方法",
+        "流動性",
+        "信託報酬"
+      ],
+      "status": "published",
+      "related": [
+        "investment-trust-vs-etf.html",
+        "investment-trust-fees.html",
+        "investment-trust-nav.html"
+      ],
+      "thumbnail": "thumbnails/etf-basics.svg",
+      "publishedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publishOrder": 53
     }
   ],
   "pages": [

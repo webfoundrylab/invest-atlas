@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<rect width="1000" height="650" rx="24" fill="#f5f8fa"/>
+<text x="500" y="48" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#203b4d">ETFを支える2つの市場</text>
+<rect x="38" y="86" width="430" height="430" rx="20" fill="#fff" stroke="#6f9aab" stroke-width="3"/>
+<rect x="532" y="86" width="430" height="430" rx="20" fill="#fff" stroke="#c18a68" stroke-width="3"/>
+<text x="253" y="128" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#315d72">流通市場（取引所）</text>
+<text x="747" y="128" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#86553c">発行市場（設定・交換）</text>
+<rect x="90" y="185" width="326" height="88" rx="14" fill="#e7f0f4"/>
+<text x="253" y="220" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#24485b">個人投資家</text>
+<text x="253" y="250" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#405d6d">証券会社を通じて注文</text>
+<path d="M253 277 V323" stroke="#47758a" stroke-width="4" fill="none"/>
+<path d="M241 310 L253 326 L265 310" stroke="#47758a" stroke-width="4" fill="none"/>
+<rect x="90" y="332" width="326" height="92" rx="14" fill="#d9e9ef"/>
+<text x="253" y="370" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#24485b">取引所でETFを売買</text>
+<text x="253" y="399" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#405d6d">市場価格・気配・売買高</text>
+<rect x="584" y="185" width="326" height="88" rx="14" fill="#f7eee8"/>
+<text x="747" y="220" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#754b35">指定参加者</text>
+<text x="747" y="250" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#805d4a">運用会社と直接取引</text>
+<path d="M747 277 V323" stroke="#a56c4c" stroke-width="4" fill="none"/>
+<path d="M735 310 L747 326 L759 310" stroke="#a56c4c" stroke-width="4" fill="none"/>
+<rect x="584" y="332" width="326" height="92" rx="14" fill="#f2e2d6"/>
+<text x="747" y="370" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#754b35">ETFの設定・交換</text>
+<text x="747" y="399" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#805d4a">資産バスケットまたは金銭</text>
+<path d="M468 376 H532" stroke="#687f8d" stroke-width="4" fill="none"/>
+<path d="M482 364 L468 376 L482 388 M518 364 L532 376 L518 388" stroke="#687f8d" stroke-width="4" fill="none"/>
+<text x="500" y="352" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#405565">裁定取引</text>
+<rect x="112" y="548" width="776" height="66" rx="14" fill="#e8edf0"/>
+<text x="500" y="575" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#2d4859">設定・交換を利用した取引が価格の連動を支える</text>
+<text x="500" y="600" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#526a78">ただし、市場価格と純資産価値の一致を保証するものではない</text>
+</svg>

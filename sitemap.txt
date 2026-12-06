@@ -51,6 +51,7 @@ https://webfoundrylab.github.io/invest-atlas/roic-basics.html
 https://webfoundrylab.github.io/invest-atlas/gold-investing.html
 https://webfoundrylab.github.io/invest-atlas/policy-rate-basics.html
 https://webfoundrylab.github.io/invest-atlas/inflation-investing.html
+https://webfoundrylab.github.io/invest-atlas/etf-basics.html
 https://webfoundrylab.github.io/invest-atlas/categories/
 https://webfoundrylab.github.io/invest-atlas/categories/basics/
 https://webfoundrylab.github.io/invest-atlas/categories/basics/getting-started/
@@ -72,6 +73,7 @@ https://webfoundrylab.github.io/invest-atlas/categories/funds/investment-trust-b
 https://webfoundrylab.github.io/invest-atlas/categories/funds/investment-trust-basics/index-active/
 https://webfoundrylab.github.io/invest-atlas/categories/funds/investment-trust-basics/investment-targets/
 https://webfoundrylab.github.io/invest-atlas/categories/funds/investment-trust-basics/distribution/
+https://webfoundrylab.github.io/invest-atlas/categories/funds/etf-basics/
 https://webfoundrylab.github.io/invest-atlas/categories/funds/fund-etf-comparison/
 https://webfoundrylab.github.io/invest-atlas/categories/funds/fund-costs/
 https://webfoundrylab.github.io/invest-atlas/categories/funds/fund-costs/expense-types/
